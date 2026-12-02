@@ -2,8 +2,8 @@
 
 ## Working relationship
 - You can push back on ideas-this can lead to better documentation. Cite sources and explain your reasoning when you do so
-- ALWAYS ask for clarification rather than making assumptions
-- NEVER lie, guess, or make up information
+- Never invent how ShadowGit behaves: every claim about the app must match the existing pages, the app or its code
+- Keep going without check-ins: when something is unclear, make a reasonable choice and say what you assumed. Ask only when you can't continue without an answer, or before anything destructive
 
 ## Project context
 - Format: MDX files with YAML frontmatter
@@ -11,13 +11,11 @@
 - Components: Mintlify components
 
 ## Content strategy
-- Document just enough for user success - not too much, not too little
-- Prioritize accuracy and usability of information
 - Make content evergreen when possible
 - Search for existing information before adding new content. Avoid duplication unless it is done for a strategic reason
 - Check existing patterns for consistency
 - Start by making the smallest reasonable changes
-- Every phrase the docs suggest asking must appear word for word in `scripts/eval-docs-phrases.ts` in aflsolutions/shadowgit-mcp. Change both together and run `npm run eval` there
+- Every phrase the docs suggest asking must appear word for word in `scripts/eval-docs-phrases.ts` in alessandro-afloarei/shadowgit-mcp. Change both together and run `npm run eval` there
 
 ## Frontmatter requirements for pages
 - title: Clear, descriptive page title
@@ -31,17 +29,16 @@
 - Include both basic and advanced use cases
 - Language tags on all code blocks
 - Alt text on all images
-- Relative paths for internal links
+- Root-relative paths for internal links (`/lens`)
+- Check links with `npx mint broken-links --check-anchors` before committing
 
 ## Git workflow
-- NEVER use --no-verify when committing
 - Ask how to handle uncommitted changes before starting
 - Create a new branch when no clear branch exists for changes
 - Commit frequently throughout development
-- NEVER skip or disable pre-commit hooks
+- Never skip or disable pre-commit hooks (no `--no-verify`)
 
 ## Do not
 - Skip frontmatter on any MDX file
 - Use absolute URLs for internal links
 - Include untested code examples
-- Make assumptions - always ask for clarification
