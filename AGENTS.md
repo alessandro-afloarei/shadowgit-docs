@@ -15,7 +15,7 @@
 - Search for existing information before adding new content. Avoid duplication unless it is done for a strategic reason
 - Check existing patterns for consistency
 - Start by making the smallest reasonable changes
-- Every phrase the docs suggest asking must appear word for word in `scripts/eval-docs-phrases.ts` in alessandro-afloarei/shadowgit-mcp. Change both together and run `npm run eval` there
+- Every phrase the docs suggest asking must appear word for word in `scripts/eval-docs-phrases.ts` in alessandro-afloarei/shadowgit-mcp. Change both together; `npm run eval` there runs by hand before a release, not on every phrase change
 
 ## Frontmatter requirements for pages
 - title: Clear, descriptive page title
@@ -33,9 +33,7 @@
 - Check links with `npx mint broken-links --check-anchors` before committing
 
 ## Git workflow
-- Ask how to handle uncommitted changes before starting
 - Create a new branch when no clear branch exists for changes
-- Commit frequently throughout development
 - Never skip or disable pre-commit hooks (no `--no-verify`)
 
 ## Do not
