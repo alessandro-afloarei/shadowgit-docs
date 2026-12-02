@@ -15,7 +15,7 @@
 - Search for existing information before adding new content. Avoid duplication unless it is done for a strategic reason
 - Check existing patterns for consistency
 - Start by making the smallest reasonable changes
-- Every phrase the docs suggest asking must appear word for word in `scripts/eval-docs-phrases.ts` in alessandro-afloarei/shadowgit-mcp. Change both together; `npm run eval` there runs by hand before a release, not on every phrase change
+- Every phrase the docs suggest asking must appear word for word in `scripts/eval-docs-phrases.ts` in alessandro-afloarei/shadowgit-mcp. Change both together; `npm run eval` there runs by hand before each MCP server release, not on every phrase change
 
 ## Frontmatter requirements for pages
 - title: Clear, descriptive page title
