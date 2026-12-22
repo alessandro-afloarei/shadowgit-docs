@@ -63,11 +63,15 @@ Click a row to open it in [Review](/review). A row's files, added and removed li
 
 Restore works on one snapshot. Open it from **All snapshots**, or click a saved snapshot's row, then pick **Restore this snapshot…** in Review's "…" menu or the command palette, and **Restore snapshot**. To undo a session, open All snapshots and pick the snapshot before it. ShadowGit:
 
-1. saves changes not yet in a snapshot, leaving out the files in `.shadowgit-ignore`, as a backup snapshot named **Before restoring** and the snapshot's hash;
-2. writes your files back as they were in that snapshot;
+1. saves changes not yet in a snapshot as a backup snapshot, named **Before restoring** and the snapshot's hash;
+2. puts your files back as they were in that snapshot, and removes the files added since;
 3. records the result, named **Restored** and the snapshot's hash.
 
-Restore writes back the files the snapshot holds. Files you created after it stay in your folder, so delete them yourself if you want them gone. To undo a restore, restore the **Before restoring** snapshot.
+Files ShadowGit doesn't save stay as they are: the ones your `.shadowgit-ignore` or `.gitignore` leaves out, and those inside another git project in your folder. If a folder or file of yours stands where the snapshot needs to put one of its files, ShadowGit says so and leaves your files as they are.
+
+To undo a restore, restore the **Before restoring** snapshot: it brings back the files the restore removed too. When everything was already saved, there is no backup snapshot, so restore the newest snapshot from before instead.
+
+If you quit ShadowGit during a restore, it finishes first. If a restore stops partway, ShadowGit says so and names the snapshot of the moment before.
 
 Restore changes the files in your folder, never your own git history.
 

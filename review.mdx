@@ -67,7 +67,7 @@ At the end of a session's review, once the session has ended, **Go back to befor
 
 - Only the session's files change. Every other file stays as it is.
 - ShadowGit first saves a snapshot of the project as it is, named "Before going back to before" and the session's title, so you can return to that moment. Then it saves a snapshot of the result.
-- It refuses while your assistant is working in the project, and when a file or folder of yours stands where going back would put one of the session's files. A session that started with ShadowGit's first snapshot of the project doesn't offer it, since going back would delete every file.
+- It refuses while your assistant is working in the project, when a file or folder of yours stands where going back would put one of the session's files, and when one of those files has edits ShadowGit can't save, such as an ignored file. A session that started with ShadowGit's first snapshot of the project doesn't offer it, since going back would delete every file.
 - If going back stops partway, ShadowGit says so and names the snapshot of the moment before.
 
 Going back needs ShadowGit 0.6.0 or later.
